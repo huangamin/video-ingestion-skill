@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local credentials and authentication material
+.env
+.env.*
+!*.example
+*.cookies.txt
+cookies*.txt
+video-ingestion.config.psd1
+
+# Downloader temporary outputs
+*.part
+*.webm
+*.m4a

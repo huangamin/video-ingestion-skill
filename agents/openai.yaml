@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Ingestion"
+  short_description: "Ingest authorized course videos into a verified MP4 library"
+  default_prompt: "Use $video-ingestion to inspect this video link and prepare it for my course library."
